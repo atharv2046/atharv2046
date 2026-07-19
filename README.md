@@ -7,6 +7,8 @@ Welcome to my GitHub! I love exploring the world of data, building handy tools, 
 ## 🚀 Top Skills
 - **Python**
 - **Data Analysis**
+- **Business Analsis**
+- **Machine Learning**
 - Jupyter, Pandas, Matplotlib
 
 ## 🛠️ Some Projects I'm Proud Of
@@ -17,7 +19,7 @@ Welcome to my GitHub! I love exploring the world of data, building handy tools, 
 - [**File Cleaner (GUI Version)**](https://github.com/atharv2046/File-Cleaner-GUI-Version-)  
   A simple desktop app to keep your directories clean and organized at the click of a button.
 
-- [**Sales Data Pipeline Dashboard**](https://github.com/atharv2046/-Sales-Data-Pipeline-Dashboard-)  
+- [**Sales Data Pipeline**](https://github.com/atharv2046/Sales-Analytics-Pipeline)  
   An end-to-end project: data pipeline, analysis, and visualization for sales data insights.
 
 ## 🌱 Currently Learning
